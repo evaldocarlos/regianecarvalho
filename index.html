@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regiane Carvalho | Brow Specialist & Permanent Makeup Artist</title>
+    <meta name="description" content="Master brow designer and permanent makeup artist based in Amsterdam. Specializing in microblading, ombre brows, lip blush, and luxury skincare treatments.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Fullscreen Slideshow + LOGO OVERLAY -->
+    <div class="slideshow-container">
+        <div class="mySlides fade"><img src="./img/capa1.png" alt="Hero 1"></div>
+        <div class="mySlides fade"><img src="./img/capa2.png" alt="Hero 2"></div>
+        <div class="mySlides fade"><img src="./img/capa3.png" alt="Hero 3"></div>
+        <div class="mySlides fade"><img src="./img/capa4.png" alt="Hero 4"></div>
+
+        <!-- LOGO OVERLAY – centered & gorgeous -->
+        <div class="logo-overlay">
+            <img src="./img/marca2.png" alt="Regiane Carvalho - Salon and Esthetics Center">
+        </div>
+    </div>
+
+    <!--  NAV -->
+    <nav>
+        <div class="logo">
+            <a href="#"><img src="./img/logo.svg" alt="Regiane Carvalho"></a>
+        </div>
+        <div class="nav-links">
+            <a href="#all-services" data-en="services">SERVICES</a>
+            <a href="#man-treatments" data-en="men">FOR MEN</a>
+            <a href="#about-me" data-en="about">ABOUT ME</a>
+            <a href="blog.html" data-en="blog">BLOG</a>                    
+            <a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l" target="_blank" data-en="book">BOOK NOW</a>
+            <a href="https://www.canva.com/design/DAFjuda1uLE/9sjajhE_eKNoC-BCp-GNsw/view?website#2:curso-de-designer-de-sobrancelhas" target="_blank" data-en="courses">COURSES</a>
+            <a href="#footer-section" data-en="contact">CONTACT</a>
+            
+            <!-- LANGUAGE SWITCHER IN NAV -->
+            <div class="lang-switch">
+                <button onclick="setLang('en')" class="lang-btn active" data-lang="en">EN</button>
+                <button onclick="setLang('nl')" class="lang-btn" data-lang="nl">NL</button>
+                <button onclick="setLang('es')" class="lang-btn" data-lang="es">ES</button>
+                <button onclick="setLang('pt')" class="lang-btn" data-lang="pt">PT</button>
+            </div>
+        </div>
+        <!-- LANGUAGE SWITCHER – ALWAYS VISIBLE ON ALL DEVICES -->
+        <div class="mobile-lang-switch">
+            <button onclick="setLang('en')" class="lang-btn" data-lang="en">EN</button>
+            <button onclick="setLang('nl')" class="lang-btn" data-lang="nl">NL</button>
+            <button onclick="setLang('es')" class="lang-btn" data-lang="es">ES</button>
+            <button onclick="setLang('pt')" class="lang-btn" data-lang="pt">PT</button>
+        </div>
+        <div class="menu-button" onclick="document.querySelector('.sidebar').classList.toggle('active')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 96 960 960">
+                <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/>
+            </svg>
+        </div>
+    </nav>
+    <!--  NAV  end-->
+
+    <!-- MOBILE SIDEBAR (now perfect dark glass) -->
+    <ul class="sidebar">
+        <li class="close-btn" onclick="document.querySelector('.sidebar').classList.remove('active')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="34" fill="white" viewBox="0 96 960 960">
+                <path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/>
+            </svg>
+        </li>
+        <li><a href="#all-services" data-en="services" onclick="document.querySelector('.sidebar').classList.remove('active')">SERVICES</a></li>
+        <li><a href="#man-treatments" data-en="men" onclick="document.querySelector('.sidebar').classList.remove('active')">FOR MEN</a></li>
+        <li><a href="#about-me" data-en="about" onclick="document.querySelector('.sidebar').classList.remove('active')">ABOUT ME</a></li>
+        <li><a href="blog.html" data-en="blog" onclick="document.querySelector('.sidebar').classList.remove('active')">BLOG & ACHIEVEMENTS</a></li>
+        <li><a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l" target="_blank" rel="noopener noreferrer" data-en="book" onclick="document.querySelector('.sidebar').classList.remove('active')">BOOK NOW</a></li>
+        <li><a href="https://www.canva.com/design/DAFjuda1uLE/9sjajhE_eKNoC-BCp-GNsw/view?website#2:curso-de-designer-de-sobrancelhas" target="_blank" rel="noopener noreferrer" data-en="courses" onclick="document.querySelector('.sidebar').classList.remove('active')">COURSES</a></li>
+        <li><a href="#footer-section" data-en="contact" onclick="document.querySelector('.sidebar').classList.remove('active')">CONTACT</a></li>
+    </ul>
+
+    <!-- Bottom hero scrolling ticker -->
+    <section class="marca">
+        <div class="ticker-wrapper">
+            <div class="ticker">
+                <div class="services">
+                    <!-- Repeated 3 times = zero blank space forever -->
+                    <a href="#eyebrow-design" data-en="eyebrows">EYEBROWS</a>
+                    <a href="#permanent-makeup" data-en="permanent_makeup">PERMANENT MAKEUP</a>
+                    <a href="#skincare" data-en="skincare">SKINCARE</a>
+                    <a href="#brazilian-waxing" data-en="brazilian_waxing">BRAZILIAN WAXING</a>
+                    <a href="#eyelashes" data-en="eyelashes">EYELASHES</a>
+    
+                    <a href="#eyebrow-design" data-en="eyebrows">EYEBROWS</a>
+                    <a href="#permanent-makeup" data-en="permanent_makeup">PERMANENT MAKEUP</a>
+                    <a href="#skincare" data-en="skincare">SKINCARE</a>
+                    <a href="#brazilian-waxing" data-en="brazilian_waxing">BRAZILIAN WAXING</a>
+                    <a href="#eyelashes" data-en="eyelashes">EYELASHES</a>
+    
+                    <a href="#eyebrow-design" data-en="eyebrows">EYEBROWS</a>
+                    <a href="#permanent-makeup" data-en="permanent_makeup">PERMANENT MAKEUP</a>
+                    <a href="#skincare" data-en="skincare">SKINCARE</a>
+                    <a href="#brazilian-waxing" data-en="brazilian_waxing">BRAZILIAN WAXING</a>
+                    <a href="#eyelashes" data-en="eyelashes">EYELASHES</a>
+
+                    <a href="#eyebrow-design" data-en="eyebrows">EYEBROWS</a>
+                    <a href="#permanent-makeup" data-en="permanent_makeup">PERMANENT MAKEUP</a>
+                    <a href="#skincare" data-en="skincare">SKINCARE</a>
+                    <a href="#brazilian-waxing" data-en="brazilian_waxing">BRAZILIAN WAXING</a>
+                    <a href="#eyelashes" data-en="eyelashes">EYELASHES</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Bottom hero scrolling ticker  end -->
+    <!-- INTRODUCTION / ACHIEVEMENTS – LUXURY GLASS CARD ON THE LEFT -->
+    <section class="intro-achievements">
+        <div class="intro-container">
+            <div class="intro-text">
+                <h2 class="intro-title">
+                    REGIANE CARVALHO<br>
+                    <span class="gold">MASTER BROW & LIP ARTIST</span>
+                </h2>
+                <div class="achievements">
+                    <p class="achievement">
+                        <p>🏆 Champion Browista Model Benelux – Shadow Category 2024</p>
+                    </p>
+                    <p class="achievement">
+                        <p>🏆 World Champion Lips – Permanent Makeup 2024</p>
+                    </p>
+                </div>
+                <p class="intro-copy">
+                    With over 10 years of international experience and countless transformed faces, 
+                    Regiane Carvalho is recognized worldwide for precision, innovation, and artistry 
+                    in eyebrow design and permanent makeup.
+                </p>
+                <a href="#about-me" class="learn-more-btn">
+                    Learn more about me
+                    <svg viewBox="0 0 24 24"><path d="M7 7h10v10l-5-5-5 5V7z"/></svg>
+                </a>
+            </div>
+            <div class="intro-image">
+                <img src="./img/regiane-world-champion-lips-2024.png" alt="Regiane Carvalho - Champion 2024">
+            </div>
+        </div>
+    </section>
+    <!-- INTRODUCTION / ACHIEVEMENTS – LUXURY GLASS CARD ON THE LEFT  END -->
+    <!-- Women Treatments Section -->
+    <section class="women-treatments" id="eyebrow-design" aria-label="Women treatments">
+        <h1 data-en="women_title">EYEBROW TREATMENT SPECIALIST</h1>
+        <div class="treatment-grid">
+            <div class="treatment-item">
+                <img src="./img/2.png" alt="Shadow Eyebrows">
+                <h2 data-en="shadow_eyebrows">SHADOW EYEBROWS</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/4.png" alt="Blush Lips Effect">
+                <h2 data-en="full_face_waxing">FULL FACE WAXING</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/5.png" alt="Eyebrows Threading">
+                <h2 data-en="eyebrows_threading">EYEBROWS THREADING</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow3.png" alt="Eyebrows Threading Design with henna">
+                <h2 data-en="threading_henna">THREADING DESIGNER WITH HENNA</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/8.png" alt="Eyebrows Microneedles with vitamins">
+                <h2 data-en="microneedling_vitamin">MICRONEEDLING WITH VITAMIN</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow1.png" alt="Eyebrows Brows laminate">
+                <h2 data-en="brows_laminate">BROWS LAMINATE</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow4.png" alt="Eyebrows Brows laminate with color">
+                <h2 data-en="brows_laminate_color">BROWS LAMINATE WITH COLOR</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow5.png" alt="Threading for lips">
+                <h2 data-en="threading_lips">THREADING FOR LIPS</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow6.png" alt="Eyebrows Microblading nano hair strokes ">
+                <h2 data-en="microneedling_nano">MICRONEEDLING NANO HAIR STROKES</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/brow1.png" alt="Mix Microblading and shadow Eyebrows">
+                <h2 data-en="mix_microneedling_shadow">MIX MICRONEEDLING AND SHADOW</h2>
+            </div>
+        </div>
+        <div class="appointment-button-container">
+            <a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l" class="appointment-button" data-en="book_appointment">BOOK AN APPOINTMENT</a>
+        </div>
+    </section>
+    <!-- Women Treatments Section end -->
+
+    <!-- man-treatments -->
+    <section class="man-treatments" id="man-treatments" aria-label="Man treatments">
+        <h1 data-en="man_title">SPECIALIST FOR MAN TREATMENTS</h1>
+        <div class="treatment-grid">
+            <div class="treatment-item">
+                <img src="./img/man/manskin.png" alt="Skin Care Clean and Treatment">
+                <h2 data-en="skin_care_clean">SKIN CARE CLEAN AND TREATMENT</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manscalp.png" alt="Scalp Micropigmentation">
+                <h2 data-en="scalp_micro">SCALP MICROPIGMENTATION</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manpeel.png" alt="Hollywood Laser Peel">
+                <h2 data-en="hollywood_peel">HOLLYWOOD LASER PEEL</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/melasma.png" alt="Melasma Treatment">
+                <h2 data-en="melasma_treat">MELASMA TREATMENT</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manlaser.png" alt="Laser Tattoo Removal">
+                <h2 data-en="laser_tattoo_rem">LASER TATTOO REMOVAL</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manlips.png" alt="Blush Lips Effect">
+                <h2 data-en="blush_lips">BLUSH LIPS EFFECT</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manthreading.png" alt="Eyebrows Threading">
+                <h2 data-en="eyebrows_threading">EYEBROWS THREADING</h2>
+            </div>
+            <div class="treatment-item">
+                <img src="./img/man/manwax.png" alt="Eyebrows Waxing">
+                <h2 data-en="eyebrows_waxing">EYEBROWS WAXING</h2>
+            </div>
+        </div>
+        <div class="appointment-button-container">
+            <a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l" class="appointment-button" data-en="book_appointment" target="_blank" rel="noopener noreferrer">BOOK AN APPOINTMENT</a>
+        </div>
+    </section>
+    <!-- man-treatments end -->
+
+    <!-- all-services -->
+    <section class="all-services" id="all-services" aria-label="All Services">
+        <h1 data-en="all_services_title">ALL SERVICES</h1>
+        <div class="services-container">
+            <div class="service-category">
+                <h2 data-en="eyebrow_designer">EYEBROW DESIGNER</h2>
+                <div class="service-item" id="eyebrow-design" aria-label="Eyebrow Design">
+                    <p data-en="eyebrows_threading">Eyebrow threading</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="full_face_waxing">Full face waxing</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="henna_hair_removal">Henna hair removal</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="threading_lips">Threading for lips</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="microneedling_eyebrow_growth">Microneedling for eyebrow hair growth</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+            </div>
+            <div class="service-category">
+                <h2 data-en="permanent_make_up">PERMANENT MAKE UP</h2>
+                <div class="service-item" id="permanent-makeup">
+                    <p data-en="microneedles_eyebrows_hairlines">Microneedles for eyebrows with hairlines</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="eyebrows_shading">Eyebrows shading technique</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="permanent_makeup_lips">Permanent make up for lips</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="lips_neutralisation">Lips neutralisation for dark colours</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="permanent_eyeliner_3">Permanent make up with the eyeliner 3 techniques</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="areola_recon">Areola reconstruction</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+                <div class="service-item">
+                    <p data-en="scar_camouflage">Scar camouflage</p>
+                    <button class="add-to-cart">+</button>
+                </div>
+            </div>
+            <button class="read-more-button" data-en="read_more">READ MORE</button>
+        </div>
+    </section>
+    <!-- all-services end -->
+    
+    <!-- about-me -->
+    <div class="about-me" id="about-me" aria-label="About me">
+        <div class="about-text">
+            <h1 data-en="about_title">ABOUT ME</h1>
+            <p data-en="about_p1">Ten years ago, when I took my first steps into the profession of permanent makeup, I dove headfirst into a world of colors and techniques that transform lives. From the beginning, I knew this would be a challenging journey, but also full of gratification.</p>
+            <p data-en="about_p2">In the early years, I faced obstacles and learned valuable lessons that shaped my technique and approach. Each client was more than a face to me; they were stories waiting to be told through each stroke, each carefully applied pigment.</p>
+            <p data-en="about_p3">I've built lasting relationships with clients who are delighted with their results. Each procedure was not just about improving physical traits, but about empowering and raising the self-esteem of each person I had the privilege of serving.</p>
+            <p data-en="about_p4">Now, looking back, I see how far I've come since that first day. It is important to ensure that you are professional in working with your clients and building them for the long term. This has also been a journey of self-discovery and growth, and I look forward to what the next chapters will bring as I continue to better myself and serve with passion and dedication.</p>
+            <div class="signature">
+                <img src="./img/signature.svg" alt="Regiane Carvalho Signature">
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="./img/perfil.JPG" alt="Regiane Carvalho">
+        </div>
+    </div>
+    <!-- about-me end-->
+    <!-- BEFORE & AFTER GALLERY (add inside your HTML where you want it – after About Me is perfect) -->
+    <section class="before-after-section" id="before-after">
+        <h2 class="section-title" data-en="before_after">BEFORE & AFTER</h2>
+        <div class="before-after-grid">
+            <div class="ba-item">
+                <img src="./img/brow1.png" alt="Before">
+                <img src="./img/brow1.png" alt="After">
+            </div>
+            <div class="ba-item">
+                <img src="./img/7.png" alt="Before">
+                <img src="./img/7.png" alt="After">
+            </div>
+            <div class="ba-item">
+                <img src="./img/6.png" alt="Before">
+                <img src="./img/6.png" alt="After">
+            </div>
+            <!-- Add more pairs as you like -->
+        </div>
+    </section>
+    <!-- review section - SIMPLIFIED & BEAUTIFUL -->
+    <section class="review-section">
+        <video autoplay muted loop playsinline class="background-video" aria-label="Background Video">
+            <source src="./img/7.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="review-content">
+            <div class="single-review">
+                <img src="./img/clientereview.png" alt="Aline" class="review-profile-picture">
+                <div class="review-text">
+                    <h2>Aline</h2>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-message">
+                        "Since arriving in the Netherlands 5 years ago, I have become a customer and I am super satisfied with the service provided by Regiane. In addition to being an excellent professional, she is also a loving person."
+                    </p>
+                    <a href="https://maps.app.goo.gl/os8Up9gptxxNvRzb6" target="_blank" rel="noopener noreferrer" class="see-more-reviews">
+                        See all reviews on Google →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- review section end -->
+    <footer class="footer-section" id="footer-section">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="./img/marca.png" alt="Regiane Carvalho Logo">
+            </div>
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h4 data-en="follow_me">FOLLOW ME</h4>
+                    <ul class="social-links">
+                        <li><a href="https://www.instagram.com/regiane.carvalho.eyebrows/" target="_blank" rel="noopener noreferrer"><img src="./img/redes/instagram.svg" alt="Instagram"></a></li>
+                        <li><a href="https://www.facebook.com/regiane.carvalhopereira.3" target="_blank" rel="noopener noreferrer"><img src="./img/redes/facebook.svg" alt="Facebook"></a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer"><img src="./img/redes/linkedin.svg" alt="LinkedIn"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-en="contact">CONTACT</h4>
+                    <p>+31 6 15064352</p>
+                    <p><a href="mailto:regianepereiracarvalho@hotmail.com">regianepereiracarvalho@hotmail.com</a></p>
+                </div>
+                <div class="footer-column">
+                    <h4 data-en="location">LOCATION</h4>
+                    <p><a href="https://maps.app.goo.gl/5xGn3eMkDEpp6wi98" target="_blank" rel="noopener noreferrer">Comeniusstraat 333<br>1065BT Amsterdam<br>Netherlands</a></p>
+                </div>
+                <div class="footer-column">
+                    <h4 data-en="open">OPEN</h4>
+                    <p>Mon - Sat 09:00 - 17:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="footer_copyright">© 2025 Regiane Carvalho — Crafted with love in Amsterdam</p>
+        </div>
+    <!-- Floating Social Icons – Instagram + WhatsApp (stacked) -->
+    <div class="floating-social">
+        <!-- Instagram Float -->
+        <div class="instagram-float">
+            <a href="https://www.instagram.com/regiane.carvalho.eyebrows/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="social-glass-icon instagram-icon" width="68" height="68">
+                    <path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+                </svg>
+            </a>
+        </div>
+        <!-- WhatsApp Float (your existing one – unchanged) -->
+        <div class="whatsapp-float">
+            <a href="https://wa.me/31615064352" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="social-glass-icon whatsapp-icon" width="68" height="68">
+                    <path d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+    <!-- Instagram Gradient (invisible but required) -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <linearGradient id="instagramGradientReal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%"   stop-color="#833AB4"/>
+                <stop offset="15%"  stop-color="#C13584"/>
+                <stop offset="35%"  stop-color="#E1306C"/>
+                <stop offset="55%"  stop-color="#FD1D1D"/>
+                <stop offset="75%"  stop-color="#F56040"/>
+                <stop offset="90%"  stop-color="#F77737"/>
+                <stop offset="100%" stop-color="#FFDC80"/>
+            </linearGradient>
+        </defs>
+    </svg>
+    <script src="js/script.js"></script>
+</body>
+</html>

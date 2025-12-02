@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Achievements | Regiane Carvalho</title>
+    <meta name="description"
+        content="World Champion in Permanent Makeup. Latest techniques, awards, and artistry from Regiane Carvalho in Amsterdam.">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+</head>
+
+<body class="blog-page">
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            <a href="index.html"><img src="./img/logo.svg" alt="Regiane Carvalho"></a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html#all-services">SERVICES</a>
+            <a href="index.html#man-treatments">FOR MEN</a>
+            <a href="index.html#about-me">ABOUT ME</a>
+            <a href="blog.html">BLOG</a>
+            <a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l"
+                target="_blank">BOOK NOW</a>
+            <a href="https://www.canva.com/design/DAFjuda1uLE/9sjajhE_eKNoC-BCp-GNsw/view?website#2:curso-de-designer-de-sobrancelhas"
+                target="_blank">COURSES</a>
+            <a href="index.html#footer-section">CONTACT</a>
+            <div class="lang-switch">
+                <button onclick="setLang('en')" class="lang-btn active" data-lang="en">EN</button>
+                <button onclick="setLang('nl')" class="lang-btn" data-lang="nl">NL</button>
+                <button onclick="setLang('es')" class="lang-btn" data-lang="es">ES</button>
+                <button onclick="setLang('pt')" class="lang-btn" data-lang="pt">PT</button>
+            </div>
+        </div>
+        <div class="mobile-lang-switch">
+            <button onclick="setLang('en')" class="lang-btn" data-lang="en">EN</button>
+            <button onclick="setLang('nl')" class="lang-btn" data-lang="nl">NL</button>
+            <button onclick="setLang('es')" class="lang-btn" data-lang="es">ES</button>
+            <button onclick="setLang('pt')" class="lang-btn" data-lang="pt">PT</button>
+        </div>
+        <div class="menu-button" onclick="document.querySelector('.sidebar').classList.toggle('active')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#222" viewBox="0 96 960 960">
+                <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+            </svg>
+        </div>
+    </nav>
+
+    <!-- MOBILE SIDEBAR (now works perfectly) -->
+    <ul class="sidebar">
+        <li class="close-btn" onclick="document.querySelector('.sidebar').classList.remove('active')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="34" fill="#222" viewBox="0 96 960 960">
+                <path
+                    d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+            </svg>
+        </li>
+        <li><a href="index.html#all-services"
+                onclick="document.querySelector('.sidebar').classList.remove('active')">SERVICES</a></li>
+        <li><a href="index.html#man-treatments"
+                onclick="document.querySelector('.sidebar').classList.remove('active')">FOR MEN</a></li>
+        <li><a href="index.html#about-me" onclick="document.querySelector('.sidebar').classList.remove('active')">ABOUT
+                ME</a></li>
+        <li><a href="blog.html" onclick="document.querySelector('.sidebar').classList.remove('active')">BLOG</a></li>
+        <li><a href="https://www.fresha.com/a/regiane-carvalho-esthetic-center-amsterdam-amesterda-comeniusstraat-333-rik17g5l"
+                target="_blank">BOOK NOW</a></li>
+        <li><a href="https://www.canva.com/design/DAFjuda1uLE/9sjajhE_eKNoC-BCp-GNsw/view?website#2:curso-de-designer-de-sobrancelhas"
+                target="_blank">COURSES</a></li>
+        <li><a href="index.html#footer-section"
+                onclick="document.querySelector('.sidebar').classList.remove('active')">CONTACT</a></li>
+    </ul>
+
+    <!-- HERO – now using inline background (100% reliable) -->
+    <section class="blog-hero"
+        style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)), url('./img/blog-hero-collage.jpeg') center/cover no-repeat; background-attachment: fixed;">
+        <div class="hero-content">
+            <h1>Blog & Achievements</h1>
+            <p>World Champion • Innovation • Artistry</p>
+        </div>
+    </section>
+
+    <!-- SHORT INTRODUCTION -->
+    <section class="blog-intro">
+        <h1>Regiane Carvalho</h1>
+        <p>
+            <strong class="highlight">Campeã Mundial em Micropigmentação</strong><br><br>
+            Sou uma autoridade reconhecida mundialmente na arte da micropigmentação, com uma trajetória marcada por
+            inovação, técnica e dedicação. Com mais de 16 anos de experiência na indústria da beleza, Regiane Carvalho
+            conquistou o título de <strong>Campeã Nacional e Mundial</strong>, destacando-se entre os melhores
+            profissionais do mundo.<br><br>
+            Com muita experiência e habilidade em comunicação, Branding, estratégia de ideias e marketing.
+        </p>
+    </section>
+
+    <!-- ARTICLES – now fully responsive -->
+    <section class="blog-articles">
+        <article class="article-card" onclick="openArticle(1)">
+            <img src="./img/regiane-world-champion-lips-2024.png" alt="World Champion Lips 2024">
+            <div class="article-content">
+                <h3>World Champion Lips 2024 – Milan</h3>
+                <p>In November 2024, I won 1st place at the World Permanent Makeup Championship in Italy...</p>
+                <a href="javascript:void(0)" class="read-more">Read full article</a>
+            </div>
+        </article>
+
+        <article class="article-card" onclick="openArticle(2)">
+            <img src="./img/new-technique.png" alt="New techniques 2025">
+            <div class="article-content">
+                <h3>New Signature Techniques 2025</h3>
+                <p>Nano Hairstrokes 2.0 and Velvet Lips — the future of natural, long-lasting beauty...</p>
+                <a href="javascript:void(0)" class="read-more">Discover more</a>
+            </div>
+        </article>
+
+        <article class="article-card" onclick="openArticle(3)">
+            <img src="./img/certificates:benelux-champion-2024.png" alt="Benelux Champion">
+            <div class="article-content">
+                <h3>Benelux Champion – Shadow Brows</h3>
+                <p>Double victory in 2024: Benelux Champion just before taking the World title...</p>
+                <a href="javascript:void(0)" class="read-more">See the winning work</a>
+            </div>
+        </article>
+    </section>
+
+    <!-- AWARDS SECTION -->
+    <section class="awards-section">
+        <h2>Major Titles & Certifications</h2>
+        <div class="awards-grid">
+            <div class="award-item">
+                <img src="./img/regiane-world-champion-lips-2024.png" alt="World Champion Lips 2024">
+                <h3>World Champion – Lips 2024</h3>
+                <p>Milan, Italy • 1st Place</p>
+            </div>
+            <div class="award-item">
+                <img src="./img/award1.png" alt="Benelux Champion">
+                <h3>Benelux Champion – Shadow Brows 2024</h3>
+                <p>Champion Browista Model Benelux</p>
+            </div>
+            <div class="award-item">
+                <img src="./img/certificates:benelux-champion-2024.png" alt="PhiBrows Artist">
+                <h3>Certified PhiBrows Artist</h3>
+                <p>Official PhiAcademy Master</p>
+            </div>
+            <div class="award-item">
+                <img src="./img/award2.png" alt="Advanced Lips Master">
+                <h3>Advanced Lips Masterclass</h3>
+                <p>Trained by World Top 3 Artists</p>
+            </div>
+            <div class="award-item">
+                <img src="./img/award3.png" alt="Safety & Hygiene">
+                <h3>Hygiene & Safety Certificate</h3>
+                <p>NVWA Approved • 100% Sterile</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="article-modal" id="articleModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <img id="modalImage" src="" alt="">
+                <div class="close-modal" onclick="closeArticle()">×</div>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="blog-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h4 data-en="follow_me">FOLLOW ME</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/regiane.carvalho.eyebrows/" target="_blank">
+                        <img src="./img/redes/instagram.svg" alt="Instagram">
+                    </a>
+                    <a href="https://www.facebook.com/regiane.carvalhopereira.3" target="_blank">
+                        <img src="./img/redes/facebook.svg" alt="Facebook">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="./img/redes/linkedin.svg" alt="LinkedIn">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-logo">
+                <img src="./img/marca.png" alt="Regiane Carvalho Logo">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="footer_copyright">© 2025 Regiane Carvalho — Crafted with love in Amsterdam</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <!-- BLOG TRANSLATION SYSTEM -->
+    <script>
+        // Blog-specific translations (add as many as you want)
+        const blogTranslations = {
+            en: {
+                blog_title: "Blog & Achievements",
+                blog_subtitle: "World Champion • Innovation • Artistry",
+                intro_title: "Regiane Carvalho",
+                intro_text: `<strong class="highlight">World Champion in Micropigmentation</strong><br><br>
+                    I am a globally recognized authority in the art of micropigmentation, with a career marked by innovation, technique, and dedication. With over 16 years of experience in the beauty industry, Regiane Carvalho has earned the title of <strong>National and World Champion</strong>, standing out among the world's top professionals.<br><br>
+                    With extensive experience and skill in communication, branding, strategy, and marketing.`,
+
+                article1_title: "World Champion Lips 2024 – Milan",
+                article1_excerpt: "In November 2024, I won 1st place at the World Permanent Makeup Championship in Italy...",
+                article1_readmore: "Read full article",
+
+                article2_title: "New Signature Techniques 2025",
+                article2_excerpt: "Nano Hairstrokes 2.0 and Velvet Lips — the future of natural, long-lasting beauty...",
+                article2_readmore: "Discover more",
+
+                article3_title: "Benelux Champion – Shadow Brows",
+                article3_excerpt: "Double victory in 2024: Benelux Champion just before taking the World title...",
+                article3_readmore: "See the winning work",
+
+                awards_title: "Major Titles & Certifications",
+                award1: "World Champion – Lips 2024",
+                award1_loc: "Milan, Italy • 1st Place",
+                award2: "Benelux Champion – Shadow Brows 2024",
+                award2_desc: "Champion Browista Model Benelux",
+                award3: "Certified PhiBrows Artist",
+                award3_desc: "Official PhiAcademy Master",
+                award4: "Advanced Lips Masterclass",
+                award4_desc: "Trained by World Top 3 Artists",
+                award5: "Hygiene & Safety Certificate",
+                award5_desc: "NVWA Approved • 100% Sterile",
+
+                follow_me: "FOLLOW ME",
+                footer_copyright: "© 2025 Regiane Carvalho — Crafted with love in Amsterdam"
+            },
+            nl: {
+                blog_title: "Blog & Prestaties",
+                blog_subtitle: "Wereldkampioen • Innovatie • Kunstzinnigheid",
+                intro_title: "Regiane Carvalho",
+                intro_text: `<strong class="highlight">Wereldkampioen Micropigmentatie</strong><br><br>
+                    Ik ben een wereldwijd erkend autoriteit in de kunst van micropigmentatie, met een carrière gekenmerkt door innovatie, techniek en toewijding. Met meer dan 16 jaar ervaring in de beauty-industrie heeft Regiane Carvalho de titel van <strong>Nationaal en Wereldkampioen</strong> verdiend...<br><br>
+                    Met veel ervaring in communicatie, branding en marketing.`,
+
+                article1_title: "Wereldkampioen Lippen 2024 – Milaan",
+                article1_excerpt: "In november 2024 won ik de 1e plaats op het Wereldkampioenschap Permanente Make-up in Italië...",
+                article1_readmore: "Lees volledig artikel",
+
+                article2_title: "Nieuwe Signature Technieken 2025",
+                article2_excerpt: "Nano Hairstrokes 2.0 en Velvet Lips — de toekomst van natuurlijke, langdurige schoonheid...",
+                article2_readmore: "Ontdek meer",
+
+                article3_title: "Benelux Kampioen – Shadow Brows",
+                article3_excerpt: "Dubbele overwinning in 2024: Benelux-kampioen vlak voor de wereldtitel...",
+                article3_readmore: "Bekijk het winnende werk",
+
+                awards_title: "Belangrijkste Titels & Certificaten",
+                award1: "Wereldkampioen – Lippen 2024",
+                award1_loc: "Milaan, Italië • 1e Plaats",
+                award2: "Benelux Kampioen – Shadow Brows 2024",
+                award2_desc: "Champion Browista Model Benelux",
+                award3: "Gecertificeerd PhiBrows Artist",
+                award3_desc: "Officiële PhiAcademy Master",
+                award4: "Advanced Lips Masterclass",
+                award4_desc: "Getraind door Top 3 wereldartiesten",
+                award5: "Hygiëne & Veiligheid Certificaat",
+                award5_desc: "NVWA Goedgekeurd • 100% Steriel",
+
+                follow_me: "VOLG MIJ",
+                footer_copyright: "© 2025 Regiane Carvalho — Met liefde gemaakt in Amsterdam"
+            },
+            es: { /* same structure as above – add Spanish when needed */ },
+            pt: {
+                blog_title: "Blog & Conquistas",
+                blog_subtitle: "Campeã Mundial • Inovação • Arte",
+                intro_title: "Regiane Carvalho",
+                intro_text: `<strong class="highlight">Campeã Mundial em Micropigmentação</strong><br><br>
+                    Sou uma autoridade reconhecida mundialmente na arte da micropigmentação, com uma trajetória marcada por inovação, técnica e dedicação. Com mais de 16 anos de experiência na indústria da beleza, Regiane Carvalho conquistou o título de <strong>Campeã Nacional e Mundial</strong>, destacando-se entre os melhores profissionais do mundo.<br><br>
+                    Com muita experiência e habilidade em comunicação, Branding, estratégia de ideias e marketing.`,
+
+                article1_title: "Campeã Mundial Lábios 2024 – Milão",
+                article1_excerpt: "Em novembro de 2024, conquistei o 1º lugar no Campeonato Mundial de Maquiagem Permanente na Itália...",
+                article1_readmore: "Ler artigo completo",
+
+                article2_title: "Novas Técnicas Signature 2025",
+                article2_excerpt: "Nano Hairstrokes 2.0 e Velvet Lips — o futuro da beleza natural e duradoura...",
+                article2_readmore: "Descubra mais",
+
+                article3_title: "Campeã Benelux – Shadow Brows",
+                article3_excerpt: "Dupla vitória em 2024: Campeã Benelux pouco antes do título mundial...",
+                article3_readmore: "Veja o trabalho vencedor",
+
+                awards_title: "Principais Títulos & Certificações",
+                award1: "Campeã Mundial – Lábios 2024",
+                award1_loc: "Milão, Itália • 1º Lugar",
+                award2: "Campeã Benelux – Shadow Brows 2024",
+                award2_desc: "Champion Browista Model Benelux",
+                award3: "Artista Certificada PhiBrows",
+                award3_desc: "Mestre Oficial PhiAcademy",
+                award4: "Masterclass Avançada de Lábios",
+                award4_desc: "Treinada pelos Top 3 Artistas do Mundo",
+                award5: "Certificado de Higiene & Segurança",
+                award5_desc: "Aprovado NVWA • 100% Estéril",
+
+                follow_me: "SIGA-ME",
+                footer_copyright: "© 2025 Regiane Carvalho — Feito com amor em Amsterdã"
+            }
+        };
+
+        // Apply blog translations
+        function applyBlogTranslation(lang) {
+            const t = blogTranslations[lang] || blogTranslations.en;
+
+            document.querySelector('.hero-content h1').textContent = t.blog_title;
+            document.querySelector('.hero-content p').textContent = t.blog_subtitle;
+            document.querySelector('.blog-intro h1').textContent = t.intro_title;
+            document.querySelector('.blog-intro p').innerHTML = t.intro_text;
+
+            document.querySelectorAll('.article-card')[0].querySelector('h3').textContent = t.article1_title;
+            document.querySelectorAll('.article-card')[0].querySelector('p').textContent = t.article1_excerpt;
+            document.querySelectorAll('.article-card')[0].querySelector('.read-more').textContent = t.article1_readmore;
+
+            document.querySelectorAll('.article-card')[1].querySelector('h3').textContent = t.article2_title;
+            document.querySelectorAll('.article-card')[1].querySelector('p').textContent = t.article2_excerpt;
+            document.querySelectorAll('.article-card')[1].querySelector('.read-more').textContent = t.article2_readmore;
+
+            document.querySelectorAll('.article-card')[2].querySelector('h3').textContent = t.article3_title;
+            document.querySelectorAll('.article-card')[2].querySelector('p').textContent = t.article3_excerpt;
+            document.querySelectorAll('.article-card')[2].querySelector('.read-more').textContent = t.article3_readmore;
+
+            document.querySelector('.awards-section h2').textContent = t.awards_title;
+            document.querySelectorAll('.award-item h3')[0].textContent = t.award1;
+            document.querySelectorAll('.award-item p')[0].textContent = t.award1_loc;
+            document.querySelectorAll('.award-item h3')[1].textContent = t.award2;
+            document.querySelectorAll('.award-item p')[1].textContent = t.award2_desc;
+            document.querySelectorAll('.award-item h3')[2].textContent = t.award3;
+            document.querySelectorAll('.award-item p')[2].textContent = t.award3_desc;
+            document.querySelectorAll('.award-item h3')[3].textContent = t.award4;
+            document.querySelectorAll('.award-item p')[3].textContent = t.award4_desc;
+            document.querySelectorAll('.award-item h3')[4].textContent = t.award5;
+            document.querySelectorAll('.award-item p')[4].textContent = t.award5_desc;
+
+            document.querySelector('[data-en="follow_me"]').textContent = t.follow_me;
+            document.querySelector('[data-en="footer_copyright"]').textContent = t.footer_copyright;
+        }
+
+        // Override setLang to also translate blog
+        const originalSetLang = setLang;
+        window.setLang = function(lang) {
+            originalSetLang(lang);
+            applyBlogTranslation(lang);
+        };
+
+        // Apply on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const saved = localStorage.getItem('siteLang') || 'en';
+            applyBlogTranslation(saved);
+        });
+    </script>
+    <script>
+        const articles = {
+            1: { title: "World Champion Lips 2024", image: "./img/regiane-world-champion-lips-2024.png", content: `<h2>World Champion in Lips – Milan 2024</h2><p>In November 2024, I won <strong>1st place worldwide</strong> in the Lips category at the World Permanent Makeup Championship in Milan, Italy. This victory is the result of 16 years of dedication and constant study of color theory and lip anatomy.</p><p>Thank you to all my clients — this trophy is yours too.</p>` },
+            2: { title: "New Techniques 2025", image: "./img/new-technique.png", content: `<h2>Nano Hairstrokes 2.0 & Velvet Lips</h2><p>Two revolutionary techniques launching in 2025: undetectable hair strokes and ultra-hydrated lips with 90% color retention after 3 years.</p><p>Be the first in Amsterdam to experience the future of natural beauty.</p>` },
+            3: { title: "Benelux Champion 2024", image: "./img/certificates:benelux-champion-2024.png", content: `<h2>Double Victory in 2024</h2><p>Just 30 days before the World Championship, I also won the Benelux title in Shadow Brows. Two gold medals in one year — proof that passion and precision always win.</p>` }
+        };
+
+        function openArticle(id) {
+            const a = articles[id];
+            document.getElementById('modalImage').src = a.image;
+            document.getElementById('modalBody').innerHTML = a.content;
+            document.getElementById('articleModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeArticle() {
+            document.getElementById('articleModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close when clicking outside or on X
+        window.addEventListener('click', e => {
+            const modal = document.getElementById('articleModal');
+            if (e.target === modal || e.target.classList.contains('close-modal')) {
+                closeArticle();
+            }
+        });
+    </script>
+</body>
+</html>
